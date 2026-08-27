@@ -1,0 +1,4 @@
+{
+  "name": "git-remote-origin",
+  "install": "python3 --version"
+}
